@@ -42,10 +42,6 @@ Saved/
 *.vspscc
 *.vscode/
 
-# Package files
-*.uasset
-*.umap
-
 # If you want to track assets, comment out the last two lines.
 # Otherwise, ignore built assets as well.
 
